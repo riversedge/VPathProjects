@@ -23,6 +23,7 @@ projects/<project-slug>/
 | --- | --- | --- |
 | [Harvest Pumpkin](projects/harvest-pumpkin/) | Plain ribbed harvest pumpkin with a curved stem, built from primitives with a circular pattern, unite, fillet and per-body color. | [harvest-pumpkin.vpath](projects/harvest-pumpkin/harvest-pumpkin.vpath), [harvest-pumpkin.gif](projects/harvest-pumpkin/harvest-pumpkin.gif), [x-tutorial.url](projects/harvest-pumpkin/x-tutorial.url) |
 | [Guitar Neck Cradle](projects/guitar-neck-cradle/) | Printable V-shaped guitar neck rest for fret work, with a recessed M6 bolt-down hole, a recessed tool tray, and rounded bottom fillets. Built from a sketch and extrude, mirror, pocket, hole, revolve, subtract and edge blend. | [guitar-neck-cradle.vpath](projects/guitar-neck-cradle/guitar-neck-cradle.vpath), [guitar-neck-cradle.gif](projects/guitar-neck-cradle/guitar-neck-cradle.gif), [x-tutorial.url](projects/guitar-neck-cradle/x-tutorial.url) |
+| [Guitar Brace Gluing Wedge](projects/guitar_brace_gluing_wedge/) | Guitar brace gluing wedge for 0.2 ml Capacity Disposable Graduated Transfer Pipettes, with a 0.6 mm leading edge, a rounded 55 x 12 mm footprint, a backing handle, a 1.2 mm feed passage, a nozzle friction seat and a 5 x 2 mm underside outlet. | [guitar-brace-gluing-wedge.vpath](projects/guitar_brace_gluing_wedge/guitar-brace-gluing-wedge.vpath), [guitar-brace-gluing-wedge.gif](projects/guitar_brace_gluing_wedge/guitar-brace-gluing-wedge.gif), [x-tutorial.url](projects/guitar_brace_gluing_wedge/x-tutorial.url) |
 
 ## How to use
 
